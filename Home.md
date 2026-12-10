@@ -42,3 +42,10 @@ flowchart LR
 | `Done` | `#1` 606 catalog + Resourcus MCP · `PR #4` 6-region sync · `#5` Visual Wiki | https://github.com/Colorado-Startups/resources/issues/1 |
 | `Next` | `#6` Weekly triage automation · `PR #3` Dependabot | https://github.com/Colorado-Startups/resources/issues/6 |
 | `Ideas` | `#7` Enrich 3 new `.co` corridor listings | https://github.com/Colorado-Startups/resources/issues/7 |
+
+## 🔄 2026-12-10 Master Plan Sync
+
+| Surface | State | Trackers |
+| --- | --- | --- |
+| Live Hub Integration | Tab #3 (`Resources`) opens full catalog directly on `/ecosystem-canvas/` with Resourcus MCP and Open Data hub links. | [`Project #21`](https://github.com/orgs/Colorado-Startups/projects/21) · [Issues](https://github.com/Colorado-Startups/resources/issues) |
+| Community Integration | Connected with open-source [`Colorado-Startups/communitas`](https://github.com/Colorado-Startups/communitas) | [`Project #30`](https://github.com/orgs/Colorado-Startups/projects/30) |
