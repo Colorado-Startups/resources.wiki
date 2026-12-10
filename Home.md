@@ -39,6 +39,6 @@ flowchart LR
 | State | Item | Link |
 | --- | --- | --- |
 | Board `#21` | Resources Project Board | https://github.com/orgs/Colorado-Startups/projects/21 |
-| `Done` | `#1` 606 catalog + Resourcus MCP · `PR #4` 6-region sync | https://github.com/Colorado-Startups/resources/issues/1 |
+| `Done` | `#1` 606 catalog + Resourcus MCP · `PR #4` 6-region sync · `#5` Visual Wiki | https://github.com/Colorado-Startups/resources/issues/1 |
 | `Next` | `#6` Weekly triage automation · `PR #3` Dependabot | https://github.com/Colorado-Startups/resources/issues/6 |
 | `Ideas` | `#7` Enrich 3 new `.co` corridor listings | https://github.com/Colorado-Startups/resources/issues/7 |
