@@ -17,8 +17,10 @@ flowchart LR
 
 | Metric | State |
 | --- | --- |
-| Taxonomy | `10` categories x `4` Canvas stages x `14` Colorado regions |
-| Catalog records | `606+` verified records |
+| Taxonomy | `10` categories x `4` Canvas stages x `14` Colorado regions (`6` locked `.co` corridors) |
+| Catalog records | `616` total (`511` active; `genome-basin: 3`, `aero-plateau: 10`, `therma-mesa: 5`) |
+| Open license | `CC0 1.0` Public Domain Dedication (`/data/*.json`) |
+| Product blueprint | [`blueprints/resourcus.yaml`](https://github.com/Colorado-Startups/resources/blob/main/blueprints/resourcus.yaml) · [`docs/RESOURCUS_APP.md`](https://github.com/Colorado-Startups/resources/blob/main/docs/RESOURCUS_APP.md) (`$99` Resourcus App, `$0` Cloudflare Worker) |
 | Freshness check | Weekly Monday run (`weekly-check.yml`) |
 | Web hub | `https://coloradostartups.org/ecosystem-canvas/` |
 | Named MCP | `https://coloradostartups.org/mcp/resourcus` |
@@ -39,13 +41,12 @@ flowchart LR
 | State | Item | Link |
 | --- | --- | --- |
 | Board `#21` | Resources Project Board | https://github.com/orgs/Colorado-Startups/projects/21 |
-| `Done` | `#1` 606 catalog + Resourcus MCP · `PR #4` 6-region sync · `#5` Visual Wiki | https://github.com/Colorado-Startups/resources/issues/1 |
+| `Done` | [`#9`](https://github.com/Colorado-Startups/resources/pull/9) (`85ac202`) Closed 3 corridor gaps (`#7`) + shipped Resourcus Worker & blueprint (`#8`) · `#1` · `PR #4` · `#5` | https://github.com/orgs/Colorado-Startups/projects/21 |
 | `Next` | `#6` Weekly triage automation · `PR #3` Dependabot | https://github.com/Colorado-Startups/resources/issues/6 |
-| `Ideas` | `#7` Enrich 3 new `.co` corridor listings | https://github.com/Colorado-Startups/resources/issues/7 |
 
-## 🔄 2026-12-10 Master Plan Sync
+## 🔄 Ecosystem Sync
 
 | Surface | State | Trackers |
 | --- | --- | --- |
-| Live Hub Integration | Tab #3 (`Resources`) opens full catalog directly on `/ecosystem-canvas/` with Resourcus MCP and Open Data hub links. | [`Project #21`](https://github.com/orgs/Colorado-Startups/projects/21) · [Issues](https://github.com/Colorado-Startups/resources/issues) |
-| Community Integration | Connected with open-source [`Colorado-Startups/communitas`](https://github.com/Colorado-Startups/communitas) | [`Project #30`](https://github.com/orgs/Colorado-Startups/projects/30) |
+| Live Hub Integration | Tab #3 (`Resources`) opens full catalog directly on `/ecosystem-canvas/` with `Resourcus` MCP (`mcp/core.mjs`) and `CC0 1.0` open data feeds. | [`Project #21`](https://github.com/orgs/Colorado-Startups/projects/21) · [Issues](https://github.com/Colorado-Startups/resources/issues) |
+| Community Integration | Connected with open-source [`Colorado-Startups/guildalf`](https://github.com/Colorado-Startups/guildalf) | [`Project #30`](https://github.com/orgs/Colorado-Startups/projects/30) |
