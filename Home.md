@@ -2,51 +2,40 @@
 
 ```mermaid
 flowchart LR
-  S["OEDIT · SBDC · Univs\nEco-Dev · Submissions"] -->|"Weekly Harvester"| V["YAML Schema +\nLink & Lint Gates"]
-  V --> W["coloradostartups.org\n/ecosystem-canvas/ · /data/resources.json"]
-  V --> M["Resourcus MCP\n/mcp/resourcus"]
-  classDef src fill:#EFF6FF,stroke:#2563EB,color:#1E3A8A
-  classDef out fill:#ECFDF5,stroke:#059669,color:#065F46
-  classDef mcp fill:#F5F3FF,stroke:#7C3AED,color:#4C1D95
-  class S,V src
-  class W out
-  class M mcp
+  S["OEDIT · SBDC · Univs\nEco-Dev · Submissions"] -->|"Weekly Harvester"| V["YAML Schema +\nLink & Lint Gates (TS)"]
+  V --> W["Static Assets CDN\nresourcus.coloradostartups.workers.dev"]
+  V --> M["Resourcus MCP\n/mcp (2026-07-28)"]
 ```
 
 ## 📊 KPIs
 
 | Metric | State |
 | --- | --- |
+| Implementation | Pure Node.js 24+ erasable TypeScript (`0` Python files, `0` runtime npm deps) |
 | Taxonomy | `10` categories x `4` Canvas stages x `14` Colorado regions (`6` locked `.co` corridors) |
-| Catalog records | `616` total (`511` active; `genome-basin: 3`, `aero-plateau: 10`, `therma-mesa: 5`) |
+| Catalog records | `616` total (`511` active, `79` review, `26` dead) |
 | Open license | `CC0 1.0` Public Domain Dedication (`/data/*.json`) |
-| Product blueprint | [`blueprints/resourcus.yaml`](https://github.com/Colorado-Startups/resources/blob/main/blueprints/resourcus.yaml) · [`docs/RESOURCUS_APP.md`](https://github.com/Colorado-Startups/resources/blob/main/docs/RESOURCUS_APP.md) (`$99` Resourcus App, `$0` Cloudflare Worker) |
+| Engine | Powered by open-source [`Colorado-Startups/resourzeus`](https://github.com/Colorado-Startups/resourzeus) |
 | Freshness check | Weekly Monday run (`weekly-check.yml`) |
-| Web hub | `https://coloradostartups.org/ecosystem-canvas/` |
-| Named MCP | `https://coloradostartups.org/mcp/resourcus` |
-| Discovery | `https://coloradostartups.org/mcp/resourcus/server-card` · `https://coloradostartups.org/.well-known/ai-catalog.json` |
+| Live Worker | `https://resourcus.coloradostartups.workers.dev/` (Lighthouse `100/100/100/100`) |
+| Named MCP | `https://coloradostartups.org/mcp/resourcus` (Official MCP Registry `active`) |
 
 ## 🤖 Resourcus MCP (`READ_ONLY`)
+
+Resourcus is an AI agent run by Colorado Startups.
 
 | Tool | Purpose |
 | --- | --- |
 | `search_resources` | Search listings by words, type, stage, and region |
 | `founder_path` | Ordered stage recommendations narrowed by need and region |
 | `by_category` | Browse resources by category or type |
-| `by_region` | Region counts, cities, and listings + MCP App card |
+| `by_region` | Region counts, cities, and listings + Atlas HUD coverage |
 | `resource_details` | Public record for one resource by id |
 
-## 🎯 Board & Open Trackers
+## 🎯 Board & Verification
 
 | State | Item | Link |
 | --- | --- | --- |
-| Board `#21` | Resources Project Board | https://github.com/orgs/Colorado-Startups/projects/21 |
-| `Done` | [`#9`](https://github.com/Colorado-Startups/resources/pull/9) (`85ac202`) Closed 3 corridor gaps (`#7`) + shipped Resourcus Worker & blueprint (`#8`) · `#1` · `PR #4` · `#5` | https://github.com/orgs/Colorado-Startups/projects/21 |
-| `Next` | `#6` Weekly triage automation · `PR #3` Dependabot | https://github.com/Colorado-Startups/resources/issues/6 |
-
-## 🔄 Ecosystem Sync
-
-| Surface | State | Trackers |
-| --- | --- | --- |
-| Live Hub Integration | Tab #3 (`Resources`) opens full catalog directly on `/ecosystem-canvas/` with `Resourcus` MCP (`mcp/core.mjs`) and `CC0 1.0` open data feeds. | [`Project #21`](https://github.com/orgs/Colorado-Startups/projects/21) · [Issues](https://github.com/Colorado-Startups/resources/issues) |
-| Community Integration | Connected with open-source [`Colorado-Startups/guildalf`](https://github.com/Colorado-Startups/guildalf) | [`Project #30`](https://github.com/orgs/Colorado-Startups/projects/30) |
+| Board `#21` (Private) | Resources Private Project Board | https://github.com/orgs/Colorado-Startups/projects/21 |
+| `Done` | [`#10`](https://github.com/Colorado-Startups/resources/pull/10), [`#11`](https://github.com/Colorado-Startups/resources/pull/11), [`#12`](https://github.com/Colorado-Startups/resources/pull/12) Pure TS migration & Lighthouse `100s` | [`c61802a`](https://github.com/Colorado-Startups/resources/commit/c61802a64a30ccf1fae3142120297c9a5aa935a5) |
+| Open Issues | Community submissions & weekly checks | [Issues](https://github.com/Colorado-Startups/resources/issues) |
