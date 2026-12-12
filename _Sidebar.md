@@ -2,11 +2,12 @@
 
 ## 🧭 Navigate
 - [🏠 Home](Home)
-- [🎯 Project board #21](https://github.com/orgs/Colorado-Startups/projects/21)
+- [🎯 Private Board #21](https://github.com/orgs/Colorado-Startups/projects/21)
 - [🐛 Issues](https://github.com/Colorado-Startups/resources/issues)
-- [📦 Code and docs](https://github.com/Colorado-Startups/resources)
-- [🌐 Live directory](https://coloradostartups.org/ecosystem-canvas/)
+- [📦 Code & Pure TS Docs](https://github.com/Colorado-Startups/resources)
+- [🌐 Live Worker](https://resourcus.coloradostartups.workers.dev/)
 - [🔌 Resourcus MCP](https://coloradostartups.org/connect/#resourcus)
+- [⚡ Engine: Resourzeus](https://github.com/Colorado-Startups/resourzeus/wiki)
 
 ## 🏛️ Ecosystem Hubs
 - [🏔️ Website](https://github.com/Colorado-Startups/website/wiki)
