@@ -1,24 +1,26 @@
 # 🧭 Resources Wiki (`Resourcus`)
 
 ```mermaid
+%%{init: {"theme":"base","themeVariables":{"primaryColor":"#EBF5FE","primaryTextColor":"#001970","primaryBorderColor":"#001970","lineColor":"#001970","textColor":"#001970"}}}%%
 flowchart LR
-  S["OEDIT · SBDC · Univs\nEco-Dev · Submissions"] -->|"Weekly Harvester"| V["YAML Schema +\nLink & Lint Gates (TS)"]
-  V --> W["Static Assets CDN\nresourcus.coloradostartups.workers.dev"]
-  V --> M["Resourcus MCP\n/mcp (2026-07-28)"]
+  S["OEDIT · SBDC · Univs<br/>Eco-Dev · Submissions"] -->|"Weekly Harvester (TS)"| V["YAML Schema + 16 Safety Gates<br/>(616 Records: 511 Active)"]
+  V --> W["Static Assets CDN<br/>resourcus.coloradostartups.workers.dev"]
+  V --> M["Resourcus MCP<br/>/mcp (2026-07-28)"]
+  V --> O["Official MCP Registry<br/>io.github.Colorado-Startups/resourcus@1.0.0"]
 ```
 
-## 📊 KPIs
+## 📊 Live Metrics
 
 | Metric | State |
 | --- | --- |
 | Implementation | Pure Node.js 24+ erasable TypeScript (`0` Python files, `0` runtime npm deps) |
 | Taxonomy | `10` categories x `4` Canvas stages x `14` Colorado regions (`6` locked `.co` corridors) |
-| Catalog records | `616` total (`511` active, `79` review, `26` dead) |
+| Catalog records | `616` total (`511` active, `79` review, `26` dead; `0` canonical URL collisions; `22` shared domain groups) |
 | Open license | `CC0 1.0` Public Domain Dedication (`/data/*.json`) |
 | Engine | Powered by open-source [`Colorado-Startups/resourzeus`](https://github.com/Colorado-Startups/resourzeus) |
 | Freshness check | Weekly Monday run (`weekly-check.yml`) |
 | Live Worker | `https://resourcus.coloradostartups.workers.dev/` (Lighthouse `100/100/100/100`) |
-| Named MCP | `https://coloradostartups.org/mcp/resourcus` (Official MCP Registry `active`) |
+| Named MCP | `https://coloradostartups.org/mcp/resourcus` (Official MCP Registry `1.0.0` live; Claude Directory `In review`) |
 
 ## 🤖 Resourcus MCP (`READ_ONLY`)
 
@@ -32,10 +34,10 @@ Resourcus is an AI agent run by Colorado Startups.
 | `by_region` | Region counts, cities, and listings + Atlas HUD coverage |
 | `resource_details` | Public record for one resource by id |
 
-## 🎯 Board & Verification
+## 🚀 Autonomous Pickup Map
 
-| State | Item | Link |
-| --- | --- | --- |
-| Board `#21` (Private) | Resources Private Project Board | https://github.com/orgs/Colorado-Startups/projects/21 |
-| `Done` | [`#10`](https://github.com/Colorado-Startups/resources/pull/10), [`#11`](https://github.com/Colorado-Startups/resources/pull/11), [`#12`](https://github.com/Colorado-Startups/resources/pull/12) Pure TS migration & Lighthouse `100s` | [`c61802a`](https://github.com/Colorado-Startups/resources/commit/c61802a64a30ccf1fae3142120297c9a5aa935a5) |
-| Open Issues | Community submissions & weekly checks | [Issues](https://github.com/Colorado-Startups/resources/issues) |
+| Link | Purpose |
+| --- | --- |
+| [🎯 Private Board #21](https://github.com/orgs/Colorado-Startups/projects/21) | Features & improvements (`P0 -> P3 -> Done`) |
+| [🐛 Issues](https://github.com/Colorado-Startups/resources/issues) | Triage (`79` review / `26` dead), `22` domain groups, CI & fixes |
+| [📦 Main Branch](https://github.com/Colorado-Startups/resources) | YAML corpus, TypeScript scripts, tests (`0` Python) |
