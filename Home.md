@@ -14,8 +14,8 @@ flowchart LR
 | Metric | State |
 | --- | --- |
 | Implementation | Pure Node.js 24+ erasable TypeScript (`0` Python files, `0` runtime npm deps) |
-| Taxonomy | `10` categories x `4` Canvas stages x `14` Colorado regions (`6` locked `.co` corridors) |
-| Catalog records | `616` total (`511` active, `79` review, `26` dead; `0` canonical URL collisions; `22` shared domain groups) |
+| Taxonomy | `10` categories x `4` Canvas stages x `6` locked `.co` regions (`94` address-placed resources synced via PR `#18`) |
+| Catalog records | `516` active resources synced to `coloradostartups.org` (`/data/resources.json`, `0` canonical URL collisions) |
 | Open license | `CC0 1.0` Public Domain Dedication (`/data/*.json`) |
 | Engine | Powered by open-source [`Colorado-Startups/resourzeus`](https://github.com/Colorado-Startups/resourzeus) |
 | Freshness check | Weekly Monday run (`weekly-check.yml`) |
