@@ -3,7 +3,7 @@
 ```mermaid
 %%{init: {"theme":"base","themeVariables":{"primaryColor":"#EBF5FE","primaryTextColor":"#001970","primaryBorderColor":"#001970","lineColor":"#001970","textColor":"#001970"}}}%%
 flowchart LR
-  S["OEDIT · SBDC · Univs<br/>Eco-Dev · Submissions"] -->|"Weekly Harvester (TS)"| V["YAML Schema + 16 Safety Gates<br/>(616 Records: 511 Active)"]
+  S["OEDIT · SBDC · Univs<br/>Eco-Dev · Submissions"] -->|"Weekly Harvester (TS)"| V["YAML Schema + 16 Safety Gates<br/>(621 Records: 566 Active, 0 Review)"]
   V --> W["Static Assets CDN<br/>resourcus.coloradostartups.workers.dev"]
   V --> M["Resourcus MCP<br/>/mcp (2026-07-28)"]
   V --> O["Official MCP Registry<br/>io.github.Colorado-Startups/resourcus@1.0.0"]
@@ -14,8 +14,8 @@ flowchart LR
 | Metric | State |
 | --- | --- |
 | Implementation | Pure Node.js 24+ erasable TypeScript (`0` Python files, `0` runtime npm deps) |
-| Taxonomy | `10` categories x `4` Canvas stages x `6` locked `.co` regions (`94` address-placed resources synced via PR `#18`) |
-| Catalog records | `516` active resources synced to `coloradostartups.org` (`/data/resources.json`, `0` canonical URL collisions) |
+| Taxonomy | `10` categories x `4` Canvas stages x `6` locked `.co` regions (`94` address-placed, `23` documented `shared_domain_hosts`) |
+| Catalog records | `621` total: `566` active (`91.1%`), `0` in review, `55` retired (`0` unannotated domains, `0` duplicate URLs) |
 | Open license | `CC0 1.0` Public Domain Dedication (`/data/*.json`) |
 | Engine | Powered by open-source [`Colorado-Startups/resourzeus`](https://github.com/Colorado-Startups/resourzeus) |
 | Freshness check | Weekly Monday run (`weekly-check.yml`) |
@@ -39,5 +39,5 @@ Resourcus is an AI agent run by Colorado Startups.
 | Link | Purpose |
 | --- | --- |
 | [🎯 Private Board #21](https://github.com/orgs/Colorado-Startups/projects/21) | Features & improvements (`P0 -> P3 -> Done`) |
-| [🐛 Issues](https://github.com/Colorado-Startups/resources/issues) | Triage (`79` review / `26` dead), `22` domain groups, CI & fixes |
+| [🐛 Issues](https://github.com/Colorado-Startups/resources/issues) | `1` open issue (`#14` `PROJECT_BOARD_TOKEN`; `#15`/`#16` closed in `#20`) |
 | [📦 Main Branch](https://github.com/Colorado-Startups/resources) | YAML corpus, TypeScript scripts, tests (`0` Python) |
