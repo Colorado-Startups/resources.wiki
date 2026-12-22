@@ -3,7 +3,7 @@
 ```mermaid
 %%{init: {"theme":"base","themeVariables":{"primaryColor":"#EBF5FE","primaryTextColor":"#001970","primaryBorderColor":"#001970","lineColor":"#001970","textColor":"#001970"}}}%%
 flowchart LR
-  S["OEDIT · SBDC · Univs<br/>Eco-Dev · Submissions"] -->|"Weekly Harvester (TS)"| V["YAML Schema + 16 Safety Gates<br/>(702 Records: 629 Active, 0 Review)"]
+  S["OEDIT · SBDC · Univs<br/>Eco-Dev · Submissions"] -->|"Weekly Harvester (TS)"| V["YAML Schema + 16 Safety Gates<br/>(787 Records: 714 Active, 0 Review)"]
   V --> W["Static Assets CDN<br/>resourcus.coloradostartups.workers.dev"]
   V --> M["Resourcus MCP<br/>https://resourzeus.coloradostartups.org/mcp"]
   V --> O["Official MCP Registry<br/>io.github.Colorado-Startups/resourcus@1.0.1"]
@@ -14,8 +14,8 @@ flowchart LR
 | Metric | State |
 | --- | --- |
 | Implementation | Pure Node.js 24+ erasable TypeScript (`0` Python files, `0` runtime npm deps) |
-| Taxonomy | `10` categories x `4` Canvas stages x `7` locked `.co` regions (`28` documented `shared_domain_hosts`, `28` `sources.yaml` page sources; `12` active `helios-mesa` resources) |
-| Catalog records | `702` total: `629` active (`89.6%`), `0` in review, `73` retired (`0` unannotated domains, `0` duplicate URLs; [`PR #32`](https://github.com/Colorado-Startups/resources/pull/32), [`PR #35`](https://github.com/Colorado-Startups/resources/pull/35), [`PR #36`](https://github.com/Colorado-Startups/resources/pull/36) & [`PR #37`](https://github.com/Colorado-Startups/resources/pull/37) closed `#30`/`#31`/`#34` and shipped Wave 1 of Startup Colorado / Colorado Startup Resources) |
+| Taxonomy | `10` categories x `4` Canvas stages x `7` locked `.co` regions (`30` documented `shared_domain_hosts`, `28` `sources.yaml` page sources; `16` active `helios-mesa` resources) |
+| Catalog records | `787` total: `714` active (`90.7%`), `0` in review, `73` retired (`0` unannotated domains, `0` duplicate URLs; [`PR #32`](https://github.com/Colorado-Startups/resources/pull/32), [`PR #35`](https://github.com/Colorado-Startups/resources/pull/35), [`PR #36`](https://github.com/Colorado-Startups/resources/pull/36), [`PR #37`](https://github.com/Colorado-Startups/resources/pull/37), [`PR #38`](https://github.com/Colorado-Startups/resources/pull/38) & [`PR #39`](https://github.com/Colorado-Startups/resources/pull/39) closed `#30`/`#31`/`#34` and completed Board `#21` card `PVTI_lADOE8y6T84BvRHbzhTnCU4` Waves 1 and 2 of Startup Colorado / Colorado Startup Resources) |
 | Open license | `CC0 1.0` Public Domain Dedication (`/data/resources.json` serves `OpenResourceCard` with optional geo fields) |
 | Engine | Powered by open-source [`Colorado-Startups/resourzeus`](https://github.com/Colorado-Startups/resourzeus) (`v1.0.1`) |
 | Freshness check | Weekly Monday run (`weekly-check.yml`) |
